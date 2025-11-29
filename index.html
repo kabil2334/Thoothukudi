@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prethik athencode Page</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(120deg, #f0f4ff, #dfe9ff);
+            color: #333;
+            animation: fadeIn 1.2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #6c63ff;
+            animation: pop 0.8s ease;
+        }
+
+        @keyframes pop {
+            0% { transform: scale(0); }
+            100% { transform: scale(1); }
+        }
+
+        h1 {
+            margin-top: 20px;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #4b49ac;
+            animation: slideDown 1s ease;
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        main {
+            width: 90%;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .post, .post-card {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            margin: 25px 0;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .post:hover, .post-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .post img, .post-card img {
+            width: 100%;
+            border-radius: 15px;
+            margin: 15px 0;
+            transition: 0.4s ease;
+        }
+
+        .post img:hover, .post-card img:hover {
+            transform: scale(1.04);
+        }
+
+        /* Buttons */
+        .read-more {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 18px;
+            background: #6c63ff;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .read-more:hover {
+            background: #554fe8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            opacity: 0.8;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="prethik_profile.jpg" alt="prethik Profile Photo" class="profile-img">
+        <h1>prethik'S PAGE</h1>
+        <p>From Elluvizhai, Marthandam  | Aspiring Software Developer</p>
+    </header>
+
+    <main>
+
+        <article class="post">
+            <h2>👋 About prethikl</h2>
+            <div class="post-meta">
+                <span>📍 Locality: Elluvizhai Marthandam </span>
+            </div>
+
+            <p>
+                Hello! My name is <strong>prethik</strong>. I am 19 years old and currently studying at <strong>NMCC Marthandam College</strong>. I completed my schooling at <strong>VJMHSS School</strong>. I enjoy learning new skills and exploring creative ideas.
+            </p>
+
+            <h3>🎧 My Hobby: Playing badminton</h3>
+            <img src="badminton_hobby.jpg" alt="badminton_hobby Photo" class="hobby-img">
+
+            <p>
+                My main hobby is <strong>playing badminton</strong>. It helps me relax, clears my mind, and inspires me every day.
+            </p>
+
+            <a href="#local" class="read-more">See My Local Surroundings &raquo;</a>
+        </article>
+
+        <section id="local">
+            <h2 style="text-align:center; margin-bottom:10px;">🏘️ My Local Surroundings & Heritage</h2>
+
+            <article class="post-card">
+                <h3>Athencode Coastline</h3>
+                <img src="beach.jpg" alt="Beach View">
+                <p>
+                    Kulakatchi offers stunning views of the river and temples. It’s peaceful, refreshing, and full of natural beauty.
+                </p>
+            </article>
+
+            <article class="post-card">
+                <h3>Local Street View</h3>
+                <img src="street_view.jpg" alt="Local Street View">
+                <p>
+                    A glimpse of my neighborhood – calm, friendly, and full of community warmth.
+                </p>
+            </article>
+        </section>
+
+        <section class="post">
+            <h2>🎯 My Future Goal</h2>
+            <p>
+                I want to become a <strong>get a great government job</strong>. I am working hard to improve my coding skills to build useful applications and solve real-world problems.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Prethik . All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
